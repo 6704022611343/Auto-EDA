@@ -1,0 +1,6 @@
+{
+  "name": "Auto-EDA",
+  "description": "ระบบวิเคราะห์ข้อมูลสถิติเบื้องต้นอัตโนมัติ (Exploratory Data Analysis) สำหรับไฟล์ CSV บนเว็บเบราว์เซอร์ พร้อมคำนวณสถิติ ตรวจจับ outlier กราฟฮิสโตแกรม และ correlation matrix",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
